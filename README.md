@@ -37,7 +37,7 @@ Olist is a Brazilian marketplace where small sellers sell online and Olist's log
 
 ## 3. Data and quality
 
-The model uses nine source files: orders, order items, reviews, sellers, payments, customers, products, the category translation and geolocation (used only to place customers on a map).
+The model uses seven source files: orders, order items, reviews, customers, products, the category translation and geolocation (used only to place customers on a map).
 
 > [!IMPORTANT]
 > Each order gets its own customer_id: 99,441 of them but only 96,096 real people (customer_unique_id). Counting customers with customer_id makes every repeat buyer look new.
